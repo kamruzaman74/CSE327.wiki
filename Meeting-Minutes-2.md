@@ -9,7 +9,7 @@ End Time: 11.40pm
 
 # Decisions
 
-    We have divided our works in 5 parts. we have discussed about Use case diargram, UI
+  
 
 Actions
 

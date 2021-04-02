@@ -16,6 +16,14 @@ const n = 'nur';
 
 var FIRST_NAME = 'khorshed';
 
+let and const are block scoped.The value of a constant can't be changed through reassignment, and it can't be re-declared.
+
+const husband = 'Elias Kanchon';
+
+// husband = 'omar sani'; //we can not reassign the value of husband
+
+console.log(husband);
+
 
 
 

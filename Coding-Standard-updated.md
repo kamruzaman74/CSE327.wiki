@@ -70,6 +70,36 @@ const Person = props => (
 
 export default Person;
 
+## Comments:
+
+JavaScript comments can be used to explain JavaScript code, and to make it more readable.It can also be used to prevent execution, when testing alternative code.
+
+### Single Line Comments-
+
+Single line comments start with //.
+Example:
+
+// Change heading:
+
+document.getElementById("myH").innerHTML = "My First Page";
+
+var x = 5;      // Declare x, give it the value of 5
+
+### Multi-line Comments-
+
+Multi-line comments start with /* and end with */.
+
+Example:
+
+/*
+The code below will change
+the heading with id = "myH"
+and the paragraph with id = "myP"
+in my web page:
+*/
+
+document.getElementById("myH").innerHTML = "My First Page";
+
 
 
 

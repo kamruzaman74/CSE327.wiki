@@ -51,6 +51,25 @@ var named = function named() {
 
 };
 
+## Functional Components:
+
+Functional components are basic JavaScript functions. These are typically arrow functions but can also be created with the regular function keyword.as we are using react js in this project we are going to use functional components.React lifecycle methods (for example, componentDidMount) cannot be used in functional components.Functional components can accept and use props.
+expression:
+
+import React from "react";
+
+const Person = props => (
+
+  <div>
+
+    <h1>Hello, {props.name}</h1>
+
+  </div>
+
+);
+
+export default Person;
+
 
 
 

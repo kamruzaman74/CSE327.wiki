@@ -27,6 +27,32 @@ const husband = 'Elias Kanchon';
 console.log(husband);
 
 
+## Method Name:
+
+Function names follow the same rules as other labels in javascript . A valid function name starts with a letter or underscore, followed by any number of 
+
+letters, numbers, or underscores.
+
+### Function expressions:
+
+// anonymous function expression
+
+var anonymous = function() {
+
+  return true;
+
+};
+
+// named function expression
+
+var named = function named() {
+
+  return true;
+
+};
+
+
+
 
 
 

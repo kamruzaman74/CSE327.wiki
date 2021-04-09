@@ -1,0 +1,1 @@
+https://github.com/lasker61/AJAX-and-JSON/blob/main/database%20schema.PNG

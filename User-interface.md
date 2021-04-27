@@ -2,11 +2,7 @@
 ![Order details page](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/Order%20details%20page.jpg)
 
 
-![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/170321595_552556535728263_2310106374235719922_n.jpg)
 
-![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/170362890_161325829203493_9000094820613684946_n.jpg)
-
-![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/170801891_827080618152543_2929197601063180330_n.jpg)
 
 ![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/171039409_455094005708837_8243475566448417691_n.jpg)
 

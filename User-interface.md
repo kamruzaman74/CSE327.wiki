@@ -1,4 +1,4 @@
-![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/170113579_263836435442801_1297747348103269246_n.jpg)
+![Cart Page](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/Cart.jpg)![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/170113579_263836435442801_1297747348103269246_n.jpg)
 ![Order details page](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/Order%20details%20page.jpg)
 ![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/170277677_1078922155923038_5453812806802056955_n.jpg)
 

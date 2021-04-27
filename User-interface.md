@@ -4,11 +4,3 @@
 
 
 
-![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/171039409_455094005708837_8243475566448417691_n.jpg)
-
-![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/171268813_852748722264050_6416059840262805628_n.jpg)
-
-![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/172725777_799337031013677_6609417103229919776_n.jpg)
-
-![](https://github.com/kamruzaman74/CSE327/blob/main/UI%20images/173099682_734302823947076_1351133528748552458_n.jpg)
-

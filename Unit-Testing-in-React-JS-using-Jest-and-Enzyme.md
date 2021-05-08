@@ -1,9 +1,11 @@
-****Why Should You Use Test-Driven Development (TDD) for ReactJS?****
+# ****Why Should You Use Test-Driven Development (TDD) for ReactJS?****
+
+
 If you have worked with ReactJS, then you probably know that code grows really fast in ReactJS. The code gets filled up with a lot of complex conditions due to service calls and change of state.
 
 Every component of your React application that lacks unit tests becomes a legacy code which is very difficult to maintain. Although we can add unit tests after we create the production code, it will be very risky as some scenarios can get overlooked which will cause the issue at the production stage.
 
-****Setting Up The Environment for Test-Driven Development (TDD)****
+## ****Setting Up The Environment for Test-Driven Development (TDD)****
 The most important thing to do first is to set up the environment for writing and running our tests.
 
 We need testing frameworks like Jest and Enzyme for implementing our test codes.
@@ -26,7 +28,7 @@ For this tutorial, we are using the following versions –
 7
 }
 
-Unit Testing With Jest
+## Unit Testing With Jest
 Jest is an open-source testing framework created by Facebook. Jest offers the best integration with ReactJS including a command line tool for test execution.
 
 Jest offers a set of matchers which makes assertions easy to read and allows us to create mock functions with zero configuration.
@@ -52,7 +54,7 @@ After installing Jest, add the following lines to your package.json file –
 6
 }
 
-****Unit Testing with Enzyme****
+## ****Unit Testing with Enzyme****
 Enzyme is also an open-source testing framework which is maintained by Airbnb. It is easier to assert, manipulate, and traverse React components in Enzyme.
 
 You can use any of the testing frameworks but it is generally better to go with Jest as it offers all the required tools for unit testing and it is being used by Facebook in all its javascript codes.
@@ -482,7 +484,12 @@ export default class ComponentName extends React.Component {
   }
 15
 }
-****Summary****
+
+
+
+
+
+## ****Summary****
 From the above example, it may seem that many of the steps are unnecessary and can be skipped, but to really execute Test-Driven Development in its purest form, I will suggest you to avoid skipping any step.
 
 Using a less strict TDD process is perfectly valid as it is a very difficult technique to master but it is definitely worth doing.

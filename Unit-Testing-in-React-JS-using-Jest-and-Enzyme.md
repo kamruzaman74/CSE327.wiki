@@ -487,9 +487,7 @@ export default class ComponentName extends React.Component {
 
 
 
-
-
-## ****Summary****
+## Summary
 From the above example, it may seem that many of the steps are unnecessary and can be skipped, but to really execute Test-Driven Development in its purest form, I will suggest you to avoid skipping any step.
 
 Using a less strict TDD process is perfectly valid as it is a very difficult technique to master but it is definitely worth doing.

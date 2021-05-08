@@ -1,15 +1,14 @@
-**Why Should You Use Test-Driven Development (TDD) for ReactJS?**
-
-If you have worked with ReactJS, then you probably know that code grows really fast in ReactJS. The code gets filled up with a lot of complex conditions due to service calls and changes of state.
+****Why Should You Use Test-Driven Development (TDD) for ReactJS?****
+If you have worked with ReactJS, then you probably know that code grows really fast in ReactJS. The code gets filled up with a lot of complex conditions due to service calls and change of state.
 
 Every component of your React application that lacks unit tests becomes a legacy code which is very difficult to maintain. Although we can add unit tests after we create the production code, it will be very risky as some scenarios can get overlooked which will cause the issue at the production stage.
 
-Setting Up The Environment for Test-Driven Development (TDD)
+****Setting Up The Environment for Test-Driven Development (TDD)****
 The most important thing to do first is to set up the environment for writing and running our tests.
 
 We need testing frameworks like Jest and Enzyme for implementing our test codes.
 
-**Setting Up the Environment for TDD**
+****Setting Up the Environment for TDD****
 For this tutorial, we are using the following versions –
 
 1
@@ -26,14 +25,15 @@ For this tutorial, we are using the following versions –
   "babel-jest": "24.5.0"
 7
 }
-**Unit Testing With Jest**
-Jest is an open-source testing framework created by Facebook. Jest offers the best integration with ReactJS including a command-line tool for test execution.
 
-Jest offers a set of matches that makes assertions easy to read and allows us to create mock functions with zero configuration.
+Unit Testing With Jest
+Jest is an open-source testing framework created by Facebook. Jest offers the best integration with ReactJS including a command line tool for test execution.
+
+Jest offers a set of matchers which makes assertions easy to read and allows us to create mock functions with zero configuration.
 
 Jest also offers “snapshot testing” to verify the component rendering result.
 
-For unit testing with Jest, first, install Jest using the following command –
+****For unit testing with Jest, first, install Jest using the following command –****
 
 1
 $ npm install -save-dev jest
@@ -51,22 +51,22 @@ After installing Jest, add the following lines to your package.json file –
  }
 6
 }
-**Unit Testing with Enzyme**
-The enzyme is also an open-source testing framework that is maintained by Airbnb. It is easier to assert, manipulate, and traverse React components in Enzyme.
+
+****Unit Testing with Enzyme****
+Enzyme is also an open-source testing framework which is maintained by Airbnb. It is easier to assert, manipulate, and traverse React components in Enzyme.
 
 You can use any of the testing frameworks but it is generally better to go with Jest as it offers all the required tools for unit testing and it is being used by Facebook in all its javascript codes.
 
-For unit testing with Enzyme, first, install Enzyme using the following command:
+**For unit testing with Enzyme, first, install Enzyme using the following command:**
 
 1
-$ npm i-save-dev enzyme
-Enzyme API
+$ npm i-save-dev enzymeEnzyme API
 To render React components and to retrieve specific nodes, you need to focus on Enzyme API. There are three ways to render a React component.
 
 Shallow Rendering
 Shallow rendering is used to ensure that your tests aren’t asserting on the behavior of child components and is also useful to constrain yourself from testing a component as a unit.
 
-**Import**
+Import
 
 1
 import { shallow } from 'enzyme';
@@ -94,9 +94,8 @@ Import
 
 1
 import { render } from 'enzyme';
+****Creating a React.js Component Using TDD****
 
-
-Creating a React.js Component Using TDD
 The very first step is to create a failing test which will try to render the ReactJS component using shallow rendering:
 
 1
@@ -223,7 +222,7 @@ Actual:
 + Array []
 
 
-**The above error states that the result from  component.getElements does not match the snapshot. So we make this test pass:**
+The above error states that the result from  component.getElements does not match the snapshot. So we make this test pass:
 
 1
 // ComponentName.js
@@ -271,7 +270,7 @@ Array [
 
 Jest will automatically sort the props or attributes in the expect function alphabetically before verifying it against the snapshot.
 
-**After test execution, we get the following error:**
+After test execution, we get the following error:
 
 1
 Received value does not match stored snapshot 1.
@@ -483,12 +482,11 @@ export default class ComponentName extends React.Component {
   }
 15
 }
-
-
-**Summary**
+****Summary****
 From the above example, it may seem that many of the steps are unnecessary and can be skipped, but to really execute Test-Driven Development in its purest form, I will suggest you to avoid skipping any step.
 
 Using a less strict TDD process is perfectly valid as it is a very difficult technique to master but it is definitely worth doing.
 
 TDD must be adopted by every developer as it increases your productivity and also improves the code quality, and applications developed using TDD technique are more modular and flexible.
+
 
